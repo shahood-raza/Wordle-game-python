@@ -19,7 +19,6 @@ A Wordle clone built with Python and `tkinter`! Guess the 5-letter word within 6
 
 ## 📸 Screenshot
 
-> *(You can add your own screenshot and rename it `screenshot.png`)*  
 ![Wordle Game Screenshot](screenshot.png)
 
 ---
